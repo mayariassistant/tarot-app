@@ -20,7 +20,18 @@ const tarotData = [
   { name: "The Moon", number: "18", arcana: "Major", meanings: { light: ["Illusion", "Fear", "Anxiety", "Subconscious", "Intuition"], shadow: ["Release of fear", "Repressed emotion", "Inner confusion"] } },
   { name: "The Sun", number: "19", arcana: "Major", meanings: { light: ["Positivity", "Fun", "Warmth", "Success", "Vitality"], shadow: ["Inner child", "Feeling down", "Overly optimistic"] } },
   { name: "Judgement", number: "20", arcana: "Major", meanings: { light: ["Judgement", "Rebirth", "Inner calling", "Absolution"], shadow: ["Self-doubt", "Inner critic", "Ignoring the call"] } },
-  { name: "The World", number: "21", arcana: "Major", meanings: { light: ["Completion", "Integration", "Accomplishment", "Travel"], shadow: ["Seeking closure", "Short-cuts", "Delays"] } }
+  { name: "The World", number: "21", arcana: "Major", meanings: { light: ["Completion", "Integration", "Accomplishment", "Travel"], shadow: ["Seeking closure", "Short-cuts", "Delays"] } },
+  // Minor Arcana - Ace of Wands to Ten of Wands
+  { name: "Ace of Wands", number: "22", arcana: "Minor", meanings: { light: ["Inspiration", "New opportunities", "Growth", "Potential"], shadow: ["Emerging ideas", "Lack of direction", "Distractions"] } },
+  { name: "Two of Wands", number: "23", arcana: "Minor", meanings: { light: ["Future planning", "Progress", "Decisions", "Discovery"], shadow: ["Fear of unknown", "Lack of planning"] } },
+  { name: "Three of Wands", number: "24", arcana: "Minor", meanings: { light: ["Expansion", "Foresight", "Overseas opportunities"], shadow: ["Playing it safe", "Lack of foresight", "Delays"] } },
+  { name: "Four of Wands", number: "25", arcana: "Minor", meanings: { light: ["Celebration", "Joy", "Harmony", "Home", "Community"], shadow: ["Personal celebration", "Inner harmony", "Conflict"] } },
+  { name: "Five of Wands", number: "26", arcana: "Minor", meanings: { light: ["Conflict", "Competition", "Disagreements", "Tension"], shadow: ["Inner conflict", "Conflict avoidance", "Resolution"] } },
+  { name: "Six of Wands", number: "27", arcana: "Minor", meanings: { light: ["Success", "Public recognition", "Progress", "Confidence"], shadow: ["Private achievement", "Fall from grace", "Egotism"] } },
+  { name: "Seven of Wands", number: "28", arcana: "Minor", meanings: { light: ["Challenge", "Competition", "Protection", "Perseverance"], shadow: ["Exhaustion", "Giving up", "Overwhelmed"] } },
+  { name: "Eight of Wands", number: "29", arcana: "Minor", meanings: { light: ["Speed", "Action", "Air travel", "Movement", "Swift change"], shadow: ["Waiting", "Slowness", "Chaos", "Delays"] } },
+  { name: "Nine of Wands", number: "30", arcana: "Minor", meanings: { light: ["Resilience", "Courage", "Persistence", "Test of faith"], shadow: ["Inner resources", "Struggle", "Overwhelmed", "Defensive"] } },
+  { name: "Ten of Wands", number: "31", arcana: "Minor", meanings: { light: ["Burden", "Extra responsibility", "Hard work", "Completion"], shadow: ["Doing it all", "Carrying the burden", "Delegation"] } }
 ];
 
 export default tarotData;
